@@ -2,11 +2,14 @@
 
 A lightweight Electron desktop application for organizing faculty self-appraisal and academic career records.
 
-## Overview
+**Project status:** Academic prototype with local storage, not a shared university system.
 
-Faculty Career App provides a single workspace for maintaining professional profile details, teaching contributions, research records, and academic activities. It is built with React and Electron as a desktop application.
+```bash
+npm install
+npm run dev
+```
 
-The project demonstrates desktop application development, reusable React components, state management, inter-process communication, and local data persistence.
+To try the main workflow, create a sample faculty profile, add a teaching record, save, and relaunch the app to see the data persist. The React interface saves through a restricted Electron preload bridge; the main process writes the JSON file.
 
 ## Features
 
@@ -71,7 +74,7 @@ npm run build
 npm run dist
 ```
 
-The installer is generated in the configured output directory, typically `release/`.
+The installer is generated in the configured output directory, `release/`.
 
 ## Data Storage
 
